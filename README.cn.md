@@ -14,11 +14,11 @@ x install diskwatch
 
 ## 代码洞察
 
-合计: **22,439** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
+合计: **22,535** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 22,095 | 1,481 | 1,793 | 43 |
+| Rust | 22,191 | 1,492 | 1,807 | 43 |
 | Python | 171 | 7 | 23 | 1 |
 | Nix | 67 | 10 | 10 | 2 |
 | Toml | 64 | 23 | 9 | 2 |
@@ -32,42 +32,42 @@ x install diskwatch
 
 ## 发布
 
-- **最新版本**: `v0.7.2` (2026-11-14)
-- **最近提交**: 2026-11-14
+- **最新版本**: `v0.7.3` (2026-12-06)
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 570 · **Fork**: 31 · **开放 issue**: 21 · **贡献者**: 8
+- **Star**: 572 · **Fork**: 31 · **开放 issue**: 21 · **贡献者**: 8
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 30 · **开放 PR**: 5 · **已关闭 issue**: 20 · **开放 issue**: 1 · **提交数**: 93
+- **发布数**: 29 · **已合并 PR**: 37 · **开放 PR**: 0 · **已关闭 issue**: 20 · **开放 issue**: 1 · **提交数**: 100
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 15 | 5 | 0 | 0 | 15 |
-| last60d | 2026-10-06 | 6 | 23 | 5 | 2 | 1 | 35 |
-| 90d | 2026-09-06 | 15 | 28 | 5 | 12 | 1 | 57 |
-| last180d | 2026-06-08 | 27 | 30 | 5 | 18 | 1 | 87 |
-| 360d | 2025-12-10 | 28 | 30 | 5 | 20 | 1 | 92 |
-| last720d | 2024-12-15 | 28 | 30 | 5 | 20 | 1 | 93 |
+| 30d | 2026-11-06 | 2 | 22 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 7 | 30 | 0 | 2 | 1 | 0 |
+| 90d | 2026-09-07 | 16 | 35 | 0 | 12 | 1 | 0 |
+| last180d | 2026-06-09 | 28 | 37 | 0 | 18 | 1 | 0 |
+| 360d | 2025-12-11 | 29 | 37 | 0 | 20 | 1 | 0 |
+| last720d | 2024-12-16 | 29 | 37 | 0 | 20 | 1 | 100 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [diskwatch-linux-aarch64-static.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-aarch64-static.tar.gz) | 1.2 MiB | `native/linux/arm64` |
-| [diskwatch-linux-aarch64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-aarch64.tar.gz) | 1.1 MiB | `native/linux/arm64` |
-| [diskwatch-linux-armv5te.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-armv5te.tar.gz) | 1.2 MiB | `native/linux/arm` |
-| [diskwatch-linux-x86_64-static.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-x86_64-static.tar.gz) | 1.3 MiB | `native/linux/x64` |
-| [diskwatch-linux-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-x86_64.tar.gz) | 1.2 MiB | `native/linux/x64` |
-| [diskwatch-macos-aarch64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-macos-aarch64.tar.gz) | 976.9 KiB | `native/darwin/arm64` |
-| [diskwatch-macos-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-macos-x86_64.tar.gz) | 1.0 MiB | `native/darwin/x64` |
-| [diskwatch-windows-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-windows-x86_64.tar.gz) | 1.0 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/SHA256SUMS) | 788 B | `other` |
+| [diskwatch-linux-aarch64-static.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-aarch64-static.tar.gz) | 1.3 MiB | `native/linux/arm64` |
+| [diskwatch-linux-aarch64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-aarch64.tar.gz) | 1.2 MiB | `native/linux/arm64` |
+| [diskwatch-linux-armv5te.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-armv5te.tar.gz) | 1.3 MiB | `native/linux/arm` |
+| [diskwatch-linux-x86_64-static.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-x86_64-static.tar.gz) | 1.4 MiB | `native/linux/x64` |
+| [diskwatch-linux-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-x86_64.tar.gz) | 1.3 MiB | `native/linux/x64` |
+| [diskwatch-macos-aarch64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-macos-aarch64.tar.gz) | 1.1 MiB | `native/darwin/arm64` |
+| [diskwatch-macos-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-macos-x86_64.tar.gz) | 1.1 MiB | `native/darwin/x64` |
+| [diskwatch-windows-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-windows-x86_64.tar.gz) | 1.2 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/SHA256SUMS) | 788 B | `other` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ diskwatch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:40:53Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:54:02Z._

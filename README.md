@@ -14,11 +14,11 @@ x install diskwatch
 
 ## Code insight
 
-Total: **22,439** lines of code across **49** files in the top 5 languages.
+Total: **22,535** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 22,095 | 1,481 | 1,793 | 43 |
+| Rust | 22,191 | 1,492 | 1,807 | 43 |
 | Python | 171 | 7 | 23 | 1 |
 | Nix | 67 | 10 | 10 | 2 |
 | Toml | 64 | 23 | 9 | 2 |
@@ -32,42 +32,42 @@ Total: **22,439** lines of code across **49** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.7.2` (2026-11-14)
-- **Last commit**: 2026-11-14
+- **Latest**: `v0.7.3` (2026-12-06)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 570 · **Forks**: 31 · **Open issues**: 21 · **Contributors**: 8
+- **Stars**: 572 · **Forks**: 31 · **Open issues**: 21 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 30 · **Open PRs**: 5 · **Closed issues**: 20 · **Open issues**: 1 · **Commits**: 93
+- **Releases**: 29 · **Merged PRs**: 37 · **Open PRs**: 0 · **Closed issues**: 20 · **Open issues**: 1 · **Commits**: 100
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 15 | 5 | 0 | 0 | 15 |
-| last60d | 2026-10-06 | 6 | 23 | 5 | 2 | 1 | 35 |
-| 90d | 2026-09-06 | 15 | 28 | 5 | 12 | 1 | 57 |
-| last180d | 2026-06-08 | 27 | 30 | 5 | 18 | 1 | 87 |
-| 360d | 2025-12-10 | 28 | 30 | 5 | 20 | 1 | 92 |
-| last720d | 2024-12-15 | 28 | 30 | 5 | 20 | 1 | 93 |
+| 30d | 2026-11-06 | 2 | 22 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 7 | 30 | 0 | 2 | 1 | 0 |
+| 90d | 2026-09-07 | 16 | 35 | 0 | 12 | 1 | 0 |
+| last180d | 2026-06-09 | 28 | 37 | 0 | 18 | 1 | 0 |
+| 360d | 2025-12-11 | 29 | 37 | 0 | 20 | 1 | 0 |
+| last720d | 2024-12-16 | 29 | 37 | 0 | 20 | 1 | 100 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [diskwatch-linux-aarch64-static.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-aarch64-static.tar.gz) | 1.2 MiB | `native/linux/arm64` |
-| [diskwatch-linux-aarch64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-aarch64.tar.gz) | 1.1 MiB | `native/linux/arm64` |
-| [diskwatch-linux-armv5te.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-armv5te.tar.gz) | 1.2 MiB | `native/linux/arm` |
-| [diskwatch-linux-x86_64-static.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-x86_64-static.tar.gz) | 1.3 MiB | `native/linux/x64` |
-| [diskwatch-linux-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-linux-x86_64.tar.gz) | 1.2 MiB | `native/linux/x64` |
-| [diskwatch-macos-aarch64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-macos-aarch64.tar.gz) | 976.9 KiB | `native/darwin/arm64` |
-| [diskwatch-macos-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-macos-x86_64.tar.gz) | 1.0 MiB | `native/darwin/x64` |
-| [diskwatch-windows-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/diskwatch-windows-x86_64.tar.gz) | 1.0 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/matthart1983/diskwatch/releases/download/v0.7.2/SHA256SUMS) | 788 B | `other` |
+| [diskwatch-linux-aarch64-static.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-aarch64-static.tar.gz) | 1.3 MiB | `native/linux/arm64` |
+| [diskwatch-linux-aarch64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-aarch64.tar.gz) | 1.2 MiB | `native/linux/arm64` |
+| [diskwatch-linux-armv5te.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-armv5te.tar.gz) | 1.3 MiB | `native/linux/arm` |
+| [diskwatch-linux-x86_64-static.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-x86_64-static.tar.gz) | 1.4 MiB | `native/linux/x64` |
+| [diskwatch-linux-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-x86_64.tar.gz) | 1.3 MiB | `native/linux/x64` |
+| [diskwatch-macos-aarch64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-macos-aarch64.tar.gz) | 1.1 MiB | `native/darwin/arm64` |
+| [diskwatch-macos-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-macos-x86_64.tar.gz) | 1.1 MiB | `native/darwin/x64` |
+| [diskwatch-windows-x86_64.tar.gz](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-windows-x86_64.tar.gz) | 1.2 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/SHA256SUMS) | 788 B | `other` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for diskwatch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:40:53Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:54:02Z._
