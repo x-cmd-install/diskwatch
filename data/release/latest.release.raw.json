@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1397125,
       "digest": "sha256:027073b0d8dedeb012d4601606c472bac970acbe227be570c90177cad300c823",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-aarch64-static.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1303986,
       "digest": "sha256:dea8ac806c256705143013c756aa2bedf1de7b87b754d59df3f43cc2033eb048",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-aarch64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1392465,
       "digest": "sha256:665ad46fbfd00f0b5b50b3fb7c2c68da11cc784befebbb090fbec3db71c674c6",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-armv5te.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1483038,
       "digest": "sha256:9ce8688bb21cc32ad2bd26c09e5e94a81a4a3d634c139161938462c45fdb72d2",
-      "download_count": 6,
+      "download_count": 21,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-x86_64-static.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1397706,
       "digest": "sha256:ed4ac55524f1fd2a491b1445b1125d8467c4b8d9ae5c8c5bd3f78ae053eab1cc",
-      "download_count": 10,
+      "download_count": 24,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-linux-x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1122524,
       "digest": "sha256:2c6c48bef9d841859b02abb789fb4863da21d090ea847a0b422367020661ac55",
-      "download_count": 2,
+      "download_count": 10,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-macos-aarch64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1188457,
       "digest": "sha256:e3e18de99a220476dc2c5a266ae0a95ca7522d3365e7f784d1b042348d4f9d1e",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-macos-x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1268373,
       "digest": "sha256:05df34caafaa3b9c2e9fe08965981fbd0cd0024eb0d30888e301b890005a3314",
-      "download_count": 22,
+      "download_count": 92,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-windows-x86_64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 788,
       "digest": "sha256:0a0b671991006b5da5e831492d27a04011dc2cb5ba010f3fb196f6fc0312b763",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-06T00:00:33Z",
       "updated_at": "2026-12-06T00:00:34Z",
       "browser_download_url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/SHA256SUMS"
