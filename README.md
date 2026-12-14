@@ -42,18 +42,18 @@ Total: **22,535** lines of code across **49** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 37 · **Open PRs**: 1 · **Closed issues**: 20 · **Open issues**: 1 · **Commits**: 100
+- **Releases**: 29 · **Merged PRs**: 37 · **Open PRs**: 2 · **Closed issues**: 20 · **Open issues**: 1 · **Commits**: 100
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 18 | 1 | 0 | 0 | 7 |
-| last60d | 2026-10-14 | 5 | 30 | 1 | 2 | 1 | 29 |
-| 90d | 2026-09-14 | 12 | 31 | 1 | 4 | 1 | 45 |
-| last180d | 2026-06-16 | 28 | 37 | 1 | 18 | 1 | 94 |
-| 360d | 2025-12-18 | 29 | 37 | 1 | 20 | 1 | 99 |
-| last720d | 2024-12-23 | 29 | 37 | 1 | 20 | 1 | 100 |
+| 30d | 2026-11-14 | 2 | 7 | 2 | 0 | 0 | 7 |
+| last60d | 2026-10-15 | 5 | 30 | 2 | 2 | 1 | 29 |
+| 90d | 2026-09-15 | 9 | 31 | 2 | 4 | 1 | 45 |
+| last180d | 2026-06-17 | 28 | 37 | 2 | 18 | 1 | 94 |
+| 360d | 2025-12-19 | 29 | 37 | 2 | 20 | 1 | 99 |
+| last720d | 2024-12-24 | 29 | 37 | 2 | 20 | 1 | 100 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for diskwatch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:14:47Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:07:31Z._
