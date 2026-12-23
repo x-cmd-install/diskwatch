@@ -27,13 +27,13 @@ Total: **22,535** lines of code across **49** files in the top 5 languages.
 ## Source
 
 - **Upstream**: <https://github.com/matthart1983/diskwatch>
-- **Homepage**: <https://netwatchlabs.com>
+- **Homepage**: <https://www.netwatchlabs.com/labs/diskwatch>
 - **License**: MIT
 
 ## Release
 
 - **Latest**: `v0.7.3` (2026-12-06)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-23
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **22,535** lines of code across **49** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 37 · **Open PRs**: 2 · **Closed issues**: 20 · **Open issues**: 1 · **Commits**: 100
+- **Releases**: 29 · **Merged PRs**: 39 · **Open PRs**: 0 · **Closed issues**: 20 · **Open issues**: 1 · **Commits**: 105
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 7 | 2 | 0 | 0 | 7 |
-| last60d | 2026-10-23 | 3 | 27 | 2 | 1 | 0 | 26 |
-| 90d | 2026-09-23 | 8 | 31 | 2 | 4 | 1 | 44 |
-| last180d | 2026-06-25 | 28 | 37 | 2 | 17 | 1 | 94 |
-| 360d | 2025-12-27 | 29 | 37 | 2 | 20 | 1 | 99 |
-| last720d | 2025-01-01 | 29 | 37 | 2 | 20 | 1 | 100 |
+| 30d | 2026-11-23 | 1 | 8 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-24 | 3 | 28 | 0 | 1 | 0 | 28 |
+| 90d | 2026-09-24 | 8 | 33 | 0 | 4 | 1 | 46 |
+| last180d | 2026-06-26 | 28 | 39 | 0 | 17 | 1 | 96 |
+| 360d | 2025-12-28 | 29 | 39 | 0 | 20 | 1 | 101 |
+| last720d | 2025-01-02 | 29 | 39 | 0 | 20 | 1 | 105 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for diskwatch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:31:05Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:01:16Z._
