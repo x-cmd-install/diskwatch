@@ -38,7 +38,7 @@ Total: **19,410** lines of code across **52** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 587 · **Forks**: 32 · **Open issues**: 21 · **Contributors**: 8
+- **Stars**: 588 · **Forks**: 32 · **Open issues**: 21 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **19,410** lines of code across **52** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 8 | 4 | 0 | 0 | 10 |
-| last60d | 2026-11-02 | 4 | 25 | 4 | 0 | 0 | 25 |
-| 90d | 2026-10-03 | 9 | 33 | 4 | 3 | 1 | 45 |
-| last180d | 2026-07-05 | 28 | 40 | 4 | 16 | 1 | 94 |
-| 360d | 2026-01-06 | 30 | 40 | 4 | 20 | 1 | 102 |
-| last720d | 2025-01-11 | 30 | 40 | 4 | 20 | 1 | 106 |
+| 30d | 2026-12-03 | 2 | 8 | 4 | 0 | 0 | 10 |
+| last60d | 2026-11-03 | 3 | 25 | 4 | 0 | 0 | 25 |
+| 90d | 2026-10-04 | 8 | 33 | 4 | 3 | 1 | 45 |
+| last180d | 2026-07-06 | 28 | 40 | 4 | 16 | 1 | 94 |
+| 360d | 2026-01-07 | 30 | 40 | 4 | 20 | 1 | 102 |
+| last720d | 2025-01-12 | 30 | 40 | 4 | 20 | 1 | 106 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for diskwatch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:43:47Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:29:04Z._
